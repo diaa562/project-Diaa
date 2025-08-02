@@ -1,0 +1,458 @@
+body{
+background-color: rgb(38, 38, 38);
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+.crud{
+margin: 20px auto;
+
+}
+.head{
+text-align: center;
+}
+.inputs{
+text-align: center;
+
+}
+.outputs{
+text-align: center;
+
+}
+#title{
+    border: none;
+    border-radius: 5px;
+    width: 70%;
+    padding: 15px;
+background-color: black;
+color: white;
+}
+#price,#ads,#taxes,#dis{
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 10px;
+    position: relative;
+    left:-55px;
+    background-color: black;
+    color: white;
+}
+#total{
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-transform: capitalize;
+    padding: 7px;
+    position: relative;
+    right:50px;
+    
+}
+#count{
+    border: none;
+    border-radius: 5px;
+    width: 70%;
+    padding: 15px;
+background-color: black;
+margin-top: 10px;
+color: white;
+}
+#category{
+    border: none;
+    border-radius: 5px;
+    width: 70%;
+    padding: 15px;
+background-color: black;
+margin-top: 10px;
+color: white;
+}
+#create{
+    border: none;
+    border-radius: 20px;
+    width: 70%;
+    padding: 10px;
+    background-color:rgb(69, 3, 131);
+    margin-top: 10px;
+    color: white;
+}
+#search{
+    border: none;
+    border-radius: 5px;
+    width: 70%;
+    padding: 15px;
+background-color: black;
+margin-top: 10px;
+color: white;
+}
+#searchTitle{
+    border: none;
+    border-radius: 20px;
+    width: 30%;
+    padding: 10px;
+    background-color:rgb(69, 3, 131);
+    margin-top: 10px;
+    color: white;
+   position: relative;
+   right: 80px;
+}
+#searchCategory{
+    border: none;
+    border-radius: 20px;
+    width: 30%;
+    padding: 10px;
+    background-color:rgb(69, 3, 131);
+    margin-top: 10px;
+    color: white;
+    position: relative;
+    right: -80px;
+}
+#DeleteAll{
+    border: none;
+    border-radius: 20px;
+    width: 73%;
+    padding: 10px;
+    background-color:rgb(69, 3, 131);
+    margin-top: 10px;
+    color: white;
+    display: none;
+    position: relative;
+    left: 180px;
+}
+#update,#delete{
+    background-color:rgb(69, 3, 131);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+
+}
+
+
+#table{
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+td{
+margin: 50px;
+
+}
+@media(min-width:500px) and (max-width:636px){
+#price,#ads,#taxes,#dis{
+left: 0;
+right: 0;
+}
+#total{
+right: 200px;
+top:50px
+}
+#dis{
+left: 25px;
+
+}
+#ads{
+left: 25px;
+
+}
+#count{
+margin-top: 50px;
+
+}
+#DeleteAll{
+    left: 70px;
+}
+
+}
+@media(min-width:637px) and (max-width:750px){
+#price,#ads,#taxes,#dis{
+left: 0;
+right: 0;
+width: 100px;
+}
+#total{
+right: 0;
+}
+#DeleteAll{
+left: 90px;
+
+}
+}
+@media(min-width:750px) and (max-width:810px){
+#price,#ads,#taxes,#dis{
+left: 15px;
+right: 0;
+width: 100px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 100px;
+
+}
+}
+@media(min-width:811px) and (max-width:910px){
+#price,#ads,#taxes,#dis{
+left: 20px;
+right: 0;
+width: 110px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 120px;
+
+}
+}
+@media(min-width:911px) and (max-width:1000px){
+#price,#ads,#taxes,#dis{
+    left: 18px;
+
+right: 0;
+width: 125px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 130px;
+
+}
+}
+@media(min-width:1000px) and (max-width:1005px){
+#price,#ads,#taxes,#dis{
+left: 18px;
+right: 0;
+width: 140px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 145px;
+
+}
+}
+@media(min-width:1006px) and (max-width:1030px){
+#price,#ads,#taxes,#dis{
+left: 18px;
+right: 0;
+width: 145px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 145px;
+
+}
+}
+@media(min-width:1030px) and (max-width:1060px){
+#price,#ads,#taxes,#dis{
+left: 17px;
+right: 0;
+width: 150px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 145px;
+
+}
+}
+@media(min-width:1061px) and (max-width:1090px){
+#price,#ads,#taxes,#dis{
+left: 10px;
+right: 0;
+width: 150px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 145px;
+
+}
+}
+@media(min-width:1090px) and (max-width:1100px){
+#price,#ads,#taxes,#dis{
+left: 5px;
+right: 0;
+width: 150px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 145px;
+
+}
+}
+@media(min-width:1101px) and (max-width:1115px){
+#price,#ads,#taxes,#dis{
+left: 3px;
+right: 0;
+width: 150px;
+}
+#total{
+right: -20px;
+}
+#DeleteAll{
+left: 145px;
+
+}
+}
+@media(min-width:300px) and (max-width:301px){
+#price,#ads,#taxes,#dis{
+left: -10px;
+right: 0;
+width: 190px;
+}
+#total{
+right: 5px;
+}
+#DeleteAll{
+left: 35px;
+
+}
+
+#title{
+    position: relative;
+left:-12px;
+}
+#searchTitle{
+left: 0;
+width: 150px;
+
+}
+#searchCategory{
+left: 0;
+width: 150px;
+
+}
+
+}
+@media(min-width:302px) and (max-width:350px){
+#price,#ads,#taxes,#dis{
+left: -5px;
+right: 0;
+width: 190px;
+}
+#total{
+    top: 45px;
+    left: -110px;
+right: -5px;
+}
+#count{
+margin-top: 50px;
+}
+#DeleteAll{
+left: 35px;
+
+}
+
+#title{
+    position: relative;
+left:-5px;
+}
+#searchTitle{
+left: 0;
+width: 150px;
+
+}
+#searchCategory{
+left: 0;
+width: 150px;
+
+}
+#dis{
+left: 20px;
+
+}
+}
+@media(min-width:351px) and (max-width:475px){
+#price,#ads,#taxes,#dis{
+left: -5px;
+right: 0;
+width: 190px;
+}
+#total{
+    top: 45px;
+    left: -115px;
+
+}
+#count{
+margin-top: 50px;
+}
+#DeleteAll{
+left: 55px;
+
+}
+
+#title{
+    position: relative;
+left:-5px;
+}
+#searchTitle{
+left: 0;
+width: 150px;
+
+}
+#searchCategory{
+left: 0;
+width: 150px;
+
+}
+#dis{
+left: 20px;
+
+}
+}
+@media(min-width:476px) and (max-width:499px){
+#price,#ads,#taxes,#dis{
+left: -5px;
+right: 0;
+width: 190px;
+}
+#total{
+    top: 10px;
+    left: -5px;
+
+}
+#count{
+margin-top: 20px;
+}
+#DeleteAll{
+left: 55px;
+
+}
+
+#title{
+    position: relative;
+left:-5px;
+}
+#searchTitle{
+left: 0;
+width: 150px;
+
+}
+#searchCategory{
+left: 0;
+width: 150px;
+
+}
+#dis{
+left: -5px;
+
+}
+}
+#p{
+/* position: absolute; */
+opacity: 0.4;
+/* top: 0; */
+}
+
+
+

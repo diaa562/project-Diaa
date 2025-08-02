@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+<div class="crud">
+<div class="head">
+<p id="p">Created By Diaa</p>
+<h2>ADD PRODUCT</h2>
+<p>PRODUCT MANAGEMENT SYSTEM</p>
+</div>
+<div class="inputs">
+<input type="text" placeholder="title" id="title">
+<br>
+<input type="number" name="" id="price" placeholder="price" onkeyup="getTotal()">
+<input type="number" name="" id="taxes" placeholder="taxes" onkeyup="getTotal()">
+<input type="number" name="" id="ads" placeholder="ads" onkeyup="getTotal()">
+<input type="number" name="" id="dis" placeholder="discount" onkeyup="getTotal()">
+<button id="total">total:</button>
+<br>
+<input type="number" name="" id="count" placeholder="count">
+<br>
+<input type="text" name="" id="category" placeholder="category">
+<br>
+<button id="create">Create</button>
+
+</div>
+<div class="outputs">
+    <input type="text"  name="" id="search" placeholder="search" onkeyup="searchData(this.value)">
+    <br>
+    <button  id="searchTitle" onclick="searchPro(this.id)">Search By Title</button>
+    <button  id="searchCategory" onclick="searchPro(this.id)">Search By Category</button>
+    <br>
+    <button id="DeleteAll">Delete All</button>
+
+
+
+</div>
+<table id="table">
+    <thead>
+
+        <tr>
+        <th id="d">ID</th>
+        <th>TITLE</th>
+        <th>PRICE</th>
+        <th>TAXES</th>
+        <th>ADS</th>
+        <th>DISCOUNT</th>
+        <th>TOTAL</th>
+        <th>CATEGORY</th>
+        <th>UPDATE</th>
+        <th>DELETE</th>
+    </tr>
+    
+</thead>
+<tbody id="tbody">
+    <!-- <td><button id="update">UPDATE</button></td>
+    <td><button id="delete">DELETE</button></td> -->
+    
+
+
+
+
+
+
+
+</tbody>
+
+
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
